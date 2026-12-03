@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TiffinBox - Fresh Meals & Campus Delivery</title>
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#" class="brand">
+        <span class="brand-icon">🍱</span>
+        <span class="brand-name">TiffinBox</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#menu">Popular Menu</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#order-form">Quick Order</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#order-form" class="btn btn-outline">Login</a>
+        <a href="#menu" class="btn btn-primary">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero Banner -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">Free delivery on orders above ₹199</span>
+          <h1>Hot, Homemade & Fast Food Delivered to Your Door</h1>
+          <p>Craving late-night momos, North Indian thalis, or cheesy wood-fired pizza? Order from top local kitchens near you in minutes.</p>
+          <div class="hero-buttons">
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            <a href="#offers" class="btn btn-outline">View Student Deals</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Assorted fresh food bowls and grilled dishes on a wooden table">
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Section 1: Food Categories -->
+    <section id="categories" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">Browse by Category</h2>
+        <p class="section-subtitle">Pick what you are craving right now</p>
+
+        <div class="category-grid">
+          <article class="category-card">
+            <span class="cat-emoji">🍛</span>
+            <h3>North Indian</h3>
+            <p>18 Kitchens</p>
+          </article>
+          <article class="category-card">
+            <span class="cat-emoji">🍕</span>
+            <h3>Pizza & Pasta</h3>
+            <p>12 Kitchens</p>
+          </article>
+          <article class="category-card">
+            <span class="cat-emoji">🍔</span>
+            <h3>Burgers</h3>
+            <p>15 Kitchens</p>
+          </article>
+          <article class="category-card">
+            <span class="cat-emoji">🥟</span>
+            <h3>Momos & Rolls</h3>
+            <p>22 Kitchens</p>
+          </article>
+          <article class="category-card">
+            <span class="cat-emoji">🍜</span>
+            <h3>Chinese</h3>
+            <p>14 Kitchens</p>
+          </article>
+          <article class="category-card">
+            <span class="cat-emoji">🍨</span>
+            <h3>Desserts</h3>
+            <p>9 Kitchens</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Section 2: Menu Items + Visual Filter Sidebar -->
+    <section id="menu" class="section-padding bg-light">
+      <div class="container">
+        <h2 class="section-title">Popular Near You</h2>
+        <p class="section-subtitle">Top-rated dishes ordered by students and locals today</p>
+
+        <div class="menu-layout">
+          <!-- Sidebar Filters (Visual UI) -->
+          <aside class="filter-sidebar" aria-label="Menu Filters">
+            <h3>Filter Dishes</h3>
+            
+            <div class="filter-group">
+              <h4>Dietary</h4>
+              <label class="checkbox-label"><input type="checkbox" checked> Pure Veg</label>
+              <label class="checkbox-label"><input type="checkbox"> Non-Veg</label>
+              <label class="checkbox-label"><input type="checkbox"> Egg</label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Price Range</h4>
+              <label class="checkbox-label"><input type="checkbox" checked> Under ₹150</label>
+              <label class="checkbox-label"><input type="checkbox"> ₹150 - ₹300</label>
+              <label class="checkbox-label"><input type="checkbox"> Above ₹300</label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Delivery Time</h4>
+              <label class="checkbox-label"><input type="checkbox"> Under 30 mins</label>
+              <label class="checkbox-label"><input type="checkbox"> Express Tiffin</label>
+            </div>
+          </aside>
+
+          <!-- CSS Grid of Food Cards -->
+          <div class="food-grid">
+            <article class="food-card">
+              <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="Margherita cheese pizza with fresh basil leaves">
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Farmhouse Cheese Pizza</h3>
+                  <span class="rating">★ 4.7</span>
+                </div>
+                <p class="restaurant-name">Oven Story Kitchen • 25 mins</p>
+                <div class="food-footer">
+                  <span class="price">₹249</span>
+                  <a href="#order-form" class="btn-small">Add +</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Double patty crispy burger with lettuce and cheese">
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Crispy Paneer Burger</h3>
+                  <span class="rating">★ 4.5</span>
+                </div>
+                <p class="restaurant-name">Burger Junction • 20 mins</p>
+                <div class="food-footer">
+                  <span class="price">₹139</span>
+                  <a href="#order-form" class="btn-small">Add +</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80" alt="Indian thali with dal makhani, paneer, naan, and rice">
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Deluxe Ghar Wali Thali</h3>
+                  <span class="rating">★ 4.8</span>
+                </div>
+                <p class="restaurant-name">Annapurna Rasoi • 30 mins</p>
+                <div class="food-footer">
+                  <span class="price">₹179</span>
+                  <a href="#order-form" class="btn-small">Add +</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80" alt="Plate of spicy fried chicken wings and dips">
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Peri-Peri Wings (6 Pcs)</h3>
+                  <span class="rating">★ 4.6</span>
+                </div>
+                <p class="restaurant-name">Grill & Chill • 28 mins</p>
+                <div class="food-footer">
+                  <span class="price">₹210</span>
+                  <a href="#order-form" class="btn-small">Add +</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=600&q=80" alt="Clay pot vegetable biryani served with raita">
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Hyderabadi Dum Biryani</h3>
+                  <span class="rating">★ 4.9</span>
+                </div>
+                <p class="restaurant-name">Biryani Blues • 35 mins</p>
+                <div class="food-footer">
+                  <span class="price">₹229</span>
+                  <a href="#order-form" class="btn-small">Add +</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="food-card">
+              <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=600&q=80" alt="Chocolate glazed donuts with colorful sprinkles">
+              <div class="food-info">
+                <div class="food-header">
+                  <h3>Choco Lava & Donut Box</h3>
+                  <span class="rating">★ 4.7</span>
+                </div>
+                <p class="restaurant-name">Sweet Cravings • 18 mins</p>
+                <div class="food-footer">
+                  <span class="price">₹149</span>
+                  <a href="#order-form" class="btn-small">Add +</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Section 3: Student & Promo Offers -->
+    <section id="offers" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">Today's Best Deals</h2>
+        <div class="offers-grid">
+          <div class="offer-box">
+            <span class="offer-tag">NEWUSER50</span>
+            <h3>Flat 50% OFF First Order</h3>
+            <p>Valid on all restaurants for new accounts. Max discount ₹120.</p>
+          </div>
+          <div class="offer-box">
+            <span class="offer-tag">HOSTEL20</span>
+            <h3>Late Night Hostel Special</h3>
+            <p>Extra 20% off between 10 PM and 2 AM on combos and snacks.</p>
+          </div>
+          <div class="offer-box">
+            <span class="offer-tag">FREEDEL</span>
+            <h3>Zero Delivery Fee</h3>
+            <p>Order above ₹199 from any partner kitchen and pay ₹0 delivery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Section 4: Customer Reviews -->
+    <section id="reviews" class="section-padding bg-light">
+      <div class="container">
+        <h2 class="section-title">What People Say</h2>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p class="review-text">"The Deluxe Thali tastes just like home food and always arrives hot before my afternoon lab."</p>
+            <div class="reviewer">
+              <strong>Rohan Verma</strong>
+              <span>BCA Student</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <p class="review-text">"Super clean packaging and their midnight delivery saved us during exam week!"</p>
+            <div class="reviewer">
+              <strong>Ananya Sharma</strong>
+              <span>Hostel Resident</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <p class="review-text">"Affordable prices compared to big apps, and the student promo codes actually work."</p>
+            <div class="reviewer">
+              <strong>Karan Mehta</strong>
+              <span>Regular Customer</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Quick Inquiry Form -->
+    <section id="order-form" class="section-padding">
+      <div class="container form-container">
+        <div class="form-header">
+          <h2>Quick Order & Tiffin Inquiry</h2>
+          <p>Want to book a weekly lunch tiffin or place a bulk order? Fill out the form below.</p>
+        </div>
+
+        <form action="#" method="post" class="inquiry-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="full-name">Full Name *</label>
+              <input type="text" id="full-name" name="full-name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Mobile Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. 9876543210" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="meal-plan">Select Option *</label>
+              <select id="meal-plan" name="meal-plan" required>
+                <option value="">-- Choose an option --</option>
+                <option value="single">Single Meal Order</option>
+                <option value="weekly">Weekly Student Tiffin</option>
+                <option value="party">Group / Party Combo</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="address">Delivery Address & Notes *</label>
+            <textarea id="address" name="address" rows="3" placeholder="House/Hostel number, street, landmark, or spice preference..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Submit Request</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>🍱 TiffinBox</h3>
+        <p>Fresh, affordable meals delivered fast across campus and nearby neighborhoods.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#menu">Popular Menu</a></li>
+          <li><a href="#offers">Promo Codes</a></li>
+          <li><a href="#order-form">Tiffin Inquiry</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul>
+          <li>Email: deepak@tiffinbox.in</li>
+          <li>Phone: +91 98110 22334</li>
+          <li>Hours: 8:00 AM - 2:00 AM</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <!-- Instagram SVG -->
+          <a href="#" aria-label="Follow TiffinBox on Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <!-- Twitter/X SVG -->
+          <a href="#" aria-label="Follow TiffinBox on Twitter">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+            </svg>
+          </a>
+          <!-- YouTube SVG -->
+          <a href="#" aria-label="Subscribe to TiffinBox on YouTube">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 TiffinBox Delivery. Built for Web Dev I Lab Assignment 5.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
